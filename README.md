@@ -68,22 +68,25 @@ What depends on the working language lives in reference files inside the skill (
 
 Install one tree, not both.
 
-**Claude Code, as a plugin**
+**Claude Code**
 
-```
-/plugin marketplace add DanielrCardoso/brand-os
-/plugin install brand-os@brand-os
+Run in the terminal:
+
+```bash
+claude plugin marketplace add DanielrCardoso/brand-os && claude plugin install brand-os@brand-os
 ```
 
-For the instructions in Portuguese, install `brand-os-pt-br@brand-os`.
+For the instructions in Portuguese, swap the last part for `brand-os-pt-br@brand-os`. Restart Claude Code afterwards.
 
-**Claude Code, copying the folders**
+**Codex**
 
+Run in the terminal:
+
+```bash
+d=$(mktemp -d) && curl -fsSL https://github.com/DanielrCardoso/brand-os/archive/refs/tags/v0.1.0.tar.gz | tar -xz -C "$d" && mkdir -p ~/.agents/skills && cp -R "$d/brand-os-0.1.0/en/skills/." ~/.agents/skills/
 ```
-git clone https://github.com/DanielrCardoso/brand-os.git
-cp -r brand-os/en/skills/* ~/.claude/skills/        # for you
-# or: cp -r brand-os/en/skills/* .claude/skills/    # this project only
-```
+
+For the instructions in Portuguese, swap `en/skills` for `pt-BR/skills`. Restart Codex afterwards.
 
 **Claude app (web or desktop)**
 
@@ -101,7 +104,7 @@ Zip each skill's folder and upload it in the skills settings. Skills that have a
 
 - **Text only.** The repository holds only text: Markdown files, three JSON manifests and the license. There are no scripts, executables or install hooks.
 - **What the skills ask the agent to do.** Some read files of your project (`project-scan`, `web-consultant`) or use web search when it is available (`market-scan`, `naming`). The ones that read code don't change it: `project-scan` is read-only and forbids copying keys, passwords and personal data, and `web-consultant` only fixes something if you ask.
-- **Install a tagged version.** A skill is a set of instructions the agent follows, from here or from anywhere else: read what you install and prefer a published version to the main branch. To pin the version, add `--branch v0.1.0` to `git clone`.
+- **Install a tagged version.** A skill is a set of instructions the agent follows, from here or from anywhere else: read what you install and prefer a published version to the main branch. The Codex command above already installs the published version, v0.1.0.
 - **Found a problem?** Open an issue in the repository.
 
 ## Bases and recommendations

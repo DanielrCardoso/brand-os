@@ -68,22 +68,25 @@ O que depende do idioma de trabalho fica em arquivos de referência dentro da sk
 
 Instale uma das árvores, não as duas.
 
-**Claude Code, como plugin**
+**Claude Code**
 
-```
-/plugin marketplace add DanielrCardoso/brand-os
-/plugin install brand-os-pt-br@brand-os
+Rode no terminal:
+
+```bash
+claude plugin marketplace add DanielrCardoso/brand-os && claude plugin install brand-os-pt-br@brand-os
 ```
 
-Para as instruções em inglês, instale `brand-os@brand-os`.
+Para as instruções em inglês, troque o final por `brand-os@brand-os`. Depois, reinicie o Claude Code.
 
-**Claude Code, copiando as pastas**
+**Codex**
 
+Rode no terminal:
+
+```bash
+d=$(mktemp -d) && curl -fsSL https://github.com/DanielrCardoso/brand-os/archive/refs/tags/v0.1.0.tar.gz | tar -xz -C "$d" && mkdir -p ~/.agents/skills && cp -R "$d/brand-os-0.1.0/pt-BR/skills/." ~/.agents/skills/
 ```
-git clone https://github.com/DanielrCardoso/brand-os.git
-cp -r brand-os/pt-BR/skills/* ~/.claude/skills/        # para você
-# ou: cp -r brand-os/pt-BR/skills/* .claude/skills/    # só neste projeto
-```
+
+Para as instruções em inglês, troque `pt-BR/skills` por `en/skills`. Depois, reinicie o Codex.
 
 **App do Claude (web ou desktop)**
 
@@ -101,7 +104,7 @@ Compacte a pasta de cada skill e envie nas configurações de skills. As skills 
 
 - **Só texto.** O repositório tem apenas texto: arquivos Markdown, três manifestos em JSON e a licença. Não há scripts, executáveis nem ganchos de instalação.
 - **O que as skills pedem ao agente.** Algumas leem arquivos do seu projeto (`project-scan`, `web-consultant`) ou usam busca na web quando ela existe (`market-scan`, `naming`). As que leem código não o alteram: a `project-scan` é só leitura e proíbe copiar chaves, senhas e dados pessoais, e a `web-consultant` só corrige se você pedir.
-- **Instale uma versão marcada.** Uma skill é um conjunto de instruções que o agente segue, daqui ou de qualquer outro lugar: leia o que instalar e prefira uma versão publicada ao ramo principal. Para fixar a versão, acrescente `--branch v0.1.0` ao `git clone`.
+- **Instale uma versão marcada.** Uma skill é um conjunto de instruções que o agente segue, daqui ou de qualquer outro lugar: leia o que instalar e prefira uma versão publicada ao ramo principal. O comando do Codex acima já instala a versão publicada, a v0.1.0.
 - **Achou um problema?** Abra uma issue no repositório.
 
 ## Bases e recomendações
