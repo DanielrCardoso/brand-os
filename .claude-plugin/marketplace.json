@@ -1,0 +1,23 @@
+{
+  "name": "brand-os",
+  "owner": {
+    "name": "Daniel Cardoso",
+    "url": "https://github.com/DanielrCardoso"
+  },
+  "metadata": {
+    "description": "26 skills that take a brand or an app from zero to launch, with a shared Source Document and a method for escaping the average answer. In English and in Brazilian Portuguese.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "brand-os",
+      "description": "Brand OS in English: 18 process skills in 6 phases (base, discovery, identity, product, presence, launch) and 8 support skills (interview, lens consultants, copy and clean-up).",
+      "source": "./en"
+    },
+    {
+      "name": "brand-os-pt-br",
+      "description": "Brand OS em português do Brasil: 18 skills de processo em 6 fases (base, descoberta, identidade, produto, presença, lançamento) e 8 skills de apoio (entrevista, consultores de lente, copy e limpeza).",
+      "source": "./pt-BR"
+    }
+  ]
+}

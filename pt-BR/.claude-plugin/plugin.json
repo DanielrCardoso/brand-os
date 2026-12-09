@@ -1,0 +1,13 @@
+{
+  "name": "brand-os-pt-br",
+  "description": "Um sistema de 26 skills que leva uma marca ou um app do zero ao lançamento: estratégia, nome, identidade verbal e visual, produto, design system, telas, crítica, presença digital, conteúdo e lançamento, com um Documento-fonte compartilhado e um próximo passo no fim de cada resposta.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Daniel Cardoso",
+    "url": "https://github.com/DanielrCardoso"
+  },
+  "homepage": "https://github.com/DanielrCardoso/brand-os",
+  "repository": "https://github.com/DanielrCardoso/brand-os",
+  "license": "MIT",
+  "skills": "./skills"
+}

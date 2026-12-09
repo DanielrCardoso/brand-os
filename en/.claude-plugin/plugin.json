@@ -1,0 +1,13 @@
+{
+  "name": "brand-os",
+  "description": "A system of 26 skills that takes a brand or an app from zero to launch: strategy, naming, verbal and visual identity, product, design system, screens, critique, digital presence, content and launch, with a shared Source Document and a next step at the end of every answer.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Daniel Cardoso",
+    "url": "https://github.com/DanielrCardoso"
+  },
+  "homepage": "https://github.com/DanielrCardoso/brand-os",
+  "repository": "https://github.com/DanielrCardoso/brand-os",
+  "license": "MIT",
+  "skills": "./skills"
+}
