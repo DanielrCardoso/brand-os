@@ -66,7 +66,7 @@ What depends on the working language lives in reference files inside the skill (
 
 ## Install
 
-These instructions follow the format other skill repositories use and have not yet been tested with this one. Install one tree, not both.
+Install one tree, not both.
 
 **Claude Code, as a plugin**
 

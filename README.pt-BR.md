@@ -66,7 +66,7 @@ O que depende do idioma de trabalho fica em arquivos de referência dentro da sk
 
 ## Instalação
 
-Estas instruções seguem o formato usado por outros repositórios de skills e ainda não foram testadas com este. Instale uma das árvores, não as duas.
+Instale uma das árvores, não as duas.
 
 **Claude Code, como plugin**
 
